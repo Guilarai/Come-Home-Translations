@@ -4,13 +4,13 @@
 translate french cc7_5ae546b6:
 
     # pc "I've been thinking about my mom a lot lately."
-    pc "J'ai beaucoup pensé à ma mère ces derniers temps."
+    pc "Je pense beaucoup à ma mère ces derniers temps."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:10
 translate french cc7_e40d782f:
 
     # sc "Really? I don't think you've ever talked to me about your mother."
-    sc "Vraiment ? Je ne crois pas que tu m'aies déjà parlé de ta mère."
+    sc "Vraiment ? Je crois que tu ne m'as jamais parlé de ta mère."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:11
 translate french cc7_020f8e37:
@@ -40,7 +40,7 @@ translate french cc7_0ee9c48b:
 translate french cc7_4b0e108d:
 
     # pc "How she looked when she was happy."
-    pc "À son air quand elle était heureuse."
+    pc "À son visage quand elle était heureuse."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:17
 translate french cc7_e818e53f:
@@ -52,13 +52,13 @@ translate french cc7_e818e53f:
 translate french cc7_348e7c78:
 
     # sc "I bet. It's hard to lose a parent. To lose that support that you always counted on."
-    sc "J'imagine. C'est dur de perdre un parent. De perdre ce soutien sur lequel on comptait toujours."
+    sc "J'imagine. C'est dur de perdre un parent. De perdre un soutien sur lequel on comptait."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:19
 translate french cc7_da14e0fd:
 
     # pc "Yeah. I can sort of understand how somebody would do some pretty crazy things to get back a person that they loved and lost."
-    pc "Ouais. Je peux en quelque sorte comprendre qu'on fasse des choses assez folles pour récupérer une personne qu'on aimait et qu'on a perdue."
+    pc "Ouais. J'en arrive à comprendre pourquoi on ferait des choses folles pour retrouver une personne qu'on aimait et qu'on a perdue."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:20
 translate french cc7_6ae9b1e8:
@@ -70,7 +70,7 @@ translate french cc7_6ae9b1e8:
 translate french cc7_cf6a6f42:
 
     # pc "Nothing specific. You know the stories where somebody does something like bury their loved one in a pet cemetery, or trade their soul to bring back somebody they lost."
-    pc "Rien de précis. Tu connais ces histoires où quelqu'un fait des choses comme enterrer son être cher dans un cimetière pour animaux, ou vendre son âme pour ramener quelqu'un qu'il a perdu."
+    pc "Rien de précis. Vous voyez ces histoires où quelqu'un fait des choses comme enterrer l'être cher dans un cimetière pour animaux, ou vendre son âme pour ramener quelqu'un qu'il a perdu."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:22
 translate french cc7_bc5b1a1e:
@@ -88,7 +88,7 @@ translate french cc7_6069639a:
 translate french cc7_be8ce256:
 
     # pc "If it hurts me this bad, I can only imagine the hell my dad must have been going through."
-    pc "Si ça me fait autant de mal, je n'ose imaginer l'enfer que mon père a dû traverser."
+    pc "Si ça me fait aussi mal, j'imagine à peine l'enfer que mon père a traversé."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:25
 translate french cc7_c65da1ae:
@@ -130,7 +130,7 @@ translate french cc7_d7205a0a:
 translate french cc7_5382d9b7:
 
     # sc "You're a good guy, [pcname]."
-    sc "T'es un type bien, [pcname]."
+    sc "Tu es un type bien, [pcname]."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:39
 translate french cc7_a9c4bfe1:
@@ -160,13 +160,13 @@ translate french cc7_2fa61200:
 translate french cc7_5bc44b07:
 
     # pc "I will."
-    pc "Je le ferai."
+    pc "D'accord."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:45
 translate french cc7_c1e718d8:
 
     # sc "You're right. Let's keep this professional."
-    sc "T'as raison. Restons professionnels."
+    sc "Tu as raison. Restons professionnels."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:47
 translate french cc7_855b480c:
@@ -214,7 +214,7 @@ translate french cc7_2fa61200_1:
 translate french cc7_5bc44b07_1:
 
     # pc "I will."
-    pc "Je le ferai."
+    pc "D'accord."
 
 # game/Scenes/CounselorChats/Conversations/7 - Mom.rpy:59
 translate french cc7_da7d5c01:
