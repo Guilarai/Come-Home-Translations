@@ -4,7 +4,7 @@
 translate french checkgertrudescenes_4b5d192d:
 
     # sc "So, did you want to talk about anything today? Or are you just here to fuck me?"
-    sc "Alors, tu voulais parler de quelque chose aujourd'hui ? Ou tu es juste là pour me baiser ?"
+    sc "Alors, tu voulais parler de quelque chose aujourd'hui ? Ou tu es juste là pour les jambes en l'air ?"
 
 # game/Scenes/CounselorChats/CounselorChat.rpy:42
 translate french checkgertrudescenes_cec29815:
@@ -22,25 +22,25 @@ translate french checkgertrudescenes_cec29815_1:
 translate french checkgertrudescenes_81fb3a31:
 
     # sc "Oh, okay then."
-    sc "Oh, d'accord alors."
+    sc "Oh, bon, d'accord."
 
 # game/Scenes/CounselorChats/CounselorChat.rpy:50
 translate french checkgertrudescenes_81fb3a31_1:
 
     # sc "Oh, okay then."
-    sc "Oh, d'accord alors."
+    sc "Oh, bon, d'accord."
 
 # game/Scenes/CounselorChats/CounselorChat.rpy:51
 translate french checkgertrudescenes_cefd7fe4:
 
     # sc "What's on your mind today?"
-    sc "Qu'est-ce qui te passe par la tête aujourd'hui ?"
+    sc "Qu'est-ce qui occupe tes pensées aujourd'hui ?"
 
 # game/Scenes/CounselorChats/CounselorChat.rpy:80
 translate french checkgertrudescenes_4e557b58:
 
     # "We just talk for a bit about whatever comes to mind."
-    "On discute juste un peu de tout ce qui nous passe par la tête."
+    "On discute un peu de tout ce qui me passe par la tête."
 
 # game/Scenes/CounselorChats/CounselorChat.rpy:81
 translate french checkgertrudescenes_c0170627:
@@ -52,19 +52,19 @@ translate french strings:
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:41
     old "Let's fuck"
-    new "Baisons"
+    new "Pour les jambes en l'air"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:44
     old "Let's fuck (NEW)"
-    new "Baisons (NOUVEAU)"
+    new "Pour les jambes en l'air (NOUVEAU)"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:47
     old "Just talk"
-    new "Juste discuter"
+    new "Juste pour parler"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:49
     old "Just talk (NEW)"
-    new "Juste discuter (NOUVEAU)"
+    new "Juste pour parler (NOUVEAU)"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:53
     old "My father"
@@ -76,7 +76,7 @@ translate french strings:
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:57
     old "This girl that lives next door to me"
-    new "Cette fille qui habite à côté de chez moi"
+    new "La fille qui habite à côté de chez moi"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:59
     old "Brazil"
@@ -100,7 +100,7 @@ translate french strings:
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:69
     old "I want to know more about you"
-    new "Je veux en savoir plus sur toi"
+    new "Je veux mieux te connaître"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:71
     old "Other worlds"
