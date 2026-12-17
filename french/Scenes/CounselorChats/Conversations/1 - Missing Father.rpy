@@ -4,13 +4,13 @@
 translate french counselorconversation1_16a1cf46:
 
     # pc "We still haven't found anything about my dad."
-    pc "On n'a toujours rien trouvé sur mon père."
+    pc "Toujours rien de nouveau à propos de mon père."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:8
 translate french counselorconversation1_054aff41:
 
     # sc "Really? The police can't tell you anything."
-    sc "Vraiment ? La police ne peut rien te dire ?"
+    sc "Vraiment ? La police ne trouve rien ?"
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:9
 translate french counselorconversation1_c683266e:
