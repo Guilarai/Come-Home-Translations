@@ -16,7 +16,7 @@ translate french cc6_4d3932c7:
 translate french cc6_e242eb63:
 
     # pc "That's the thing, I'm not sure."
-    pc "C'est justement ça, je ne sais pas trop."
+    pc "Justement, je ne sais pas trop."
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:12
 translate french cc6_b24c2eeb:
@@ -34,19 +34,19 @@ translate french cc6_66ab9496:
 translate french cc6_bfdd91b2:
 
     # pc "But now that I'm here in Skyhill, I'm kind of liking this place again."
-    pc "Mais maintenant que je suis ici à Skyhill, je commence à aimer cet endroit à nouveau."
+    pc "Mais maintenant que je suis ici à Skyhill, je recommence à aimer le coin."
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:15
 translate french cc6_f025e18e:
 
     # sc "And now you don't want to move away?"
-    sc "Et maintenant, tu ne veux plus partir ?"
+    sc "Et tu n'as plus envie de partir ?"
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:16
 translate french cc6_bc1428f9:
 
     # pc "Not really."
-    pc "Pas vraiment."
+    pc "Plus trop."
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:17
 translate french cc6_fb807b53:
@@ -64,7 +64,7 @@ translate french cc6_070153a2:
 translate french cc6_e256d723:
 
     # sc "I think it's good that you're happy here."
-    sc "Je trouve ça bien que tu sois heureuse ici."
+    sc "Je trouve ça bien que tu sois heureux ici."
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:20
 translate french cc6_26be0970:
@@ -76,13 +76,13 @@ translate french cc6_26be0970:
 translate french cc6_7c65efc6:
 
     # sc "The main thing is that you're happy, wherever you end up."
-    sc "L'essentiel, c'est que tu sois heureuse, où que tu finisses par aller."
+    sc "L'essentiel, c'est que tu sois heureux, où que tu ailles."
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:22
 translate french cc6_4b2732e5:
 
     # sc "Just keep doing what makes you the most happy."
-    sc "Continue simplement à faire ce qui te rend le plus heureuse."
+    sc "Continue simplement à faire ce qui te rend le plus heureux."
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:23
 translate french cc6_f3f0b508:
@@ -100,11 +100,11 @@ translate french cc6_92ea774c:
 translate french cc6_a8f0ee70:
 
     # pc "I better get to class, I guess."
-    pc "Je ferais mieux d'aller en cours, je suppose."
+    pc "Il est temps d'aller en cours, j'imagine."
 
 # game/Scenes/CounselorChats/Conversations/6 - After College.rpy:27
 translate french cc6_300f3cc2:
 
     # sc "Okay. See you next time, [pcname]."
-    sc "D'accord. À la prochaine, [pcname]."
+    sc "Oui. À la prochaine, [pcname]."
 
