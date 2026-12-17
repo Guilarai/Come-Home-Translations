@@ -34,7 +34,7 @@ translate french counselorconversation1_07157d28:
 translate french counselorconversation1_18fdb724:
 
     # pc "The lead detective seems to care, but she doesn't have enough people to help her."
-    pc "L'inspectrice chargée de l'affaire semble s'en soucier, mais elle n'a pas assez de personnel pour l'aider."
+    pc "L'inspectrice chargée de l'affaire a l'air vraiment investie, mais elle n'a pas assez de personnel pour l'aider."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:13
 translate french counselorconversation1_8369ad8b:
@@ -82,19 +82,19 @@ translate french counselorconversation1_f29c1b7f:
 translate french counselorconversation1_bd0faada:
 
     # sc "I'm so sorry."
-    sc "Je suis vraiment désolé."
+    sc "Je suis vraiment désolée."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:23
 translate french counselorconversation1_0b983a40:
 
     # pc "It's okay. My dad and I were practically inseparable when I was growing up though."
-    pc "Ce n’est pas grave. Mon père et moi étions pratiquement inséparables quand j’étais enfant."
+    pc "C’est pas grave. Mon père et moi étions pratiquement inséparables quand j’étais enfant."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:24
 translate french counselorconversation1_a44baf9d:
 
     # pc "During the last few years, we'd sort of lost contact."
-    pc "Ces dernières années, on s’était un peu perdus de vue."
+    pc "Ces dernières années, on s’était un peu... perdus de vue."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:25
 translate french counselorconversation1_5b951843:
@@ -106,25 +106,25 @@ translate french counselorconversation1_5b951843:
 translate french counselorconversation1_2d7b47cc:
 
     # pc "I was upset about Lisa. He just brought her into our life without even asking me."
-    pc "J’étais en colère à cause de Lisa. Il l’a fait entrer dans notre vie sans même me demander mon avis."
+    pc "J’étais en colère à cause de Lisa. Il l’a faite entrer dans notre vie sans même me demander mon avis."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:27
 translate french counselorconversation1_c66f26fb:
 
     # pc "It felt like he was trying to replace Mom."
-    pc "J’avais l’impression qu’il essayait de remplacer maman."
+    pc "J’avais l’impression qu’il essayait de remplacer Maman."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:30
 translate french counselorconversation1_b5c403cc:
 
     # pc "But I see now that I was an idiot. Lisa is great and Dad deserved to be happy."
-    pc "Mais je me rends compte maintenant que j’étais idiot. Lisa est géniale et papa méritait d’être heureux."
+    pc "Mais je me rends compte maintenant que c’était idiot de ma part. Lisa est géniale et Papa méritait d’être heureux."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:31
 translate french counselorconversation1_8836c69a:
 
     # pc "I said all these horrible things and now I feel like I might never get to apologize for them."
-    pc "J’ai dit toutes ces choses horribles et maintenant j’ai l’impression que je ne pourrai peut-être jamais m’excuser."
+    pc "Je lui ai dit des choses horribles, et maintenant j’ai l’impression que je ne pourrai peut-être jamais m’excuser."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:32
 translate french counselorconversation1_18626ff2:
@@ -136,13 +136,13 @@ translate french counselorconversation1_18626ff2:
 translate french counselorconversation1_fef3613e:
 
     # sc "We all say horrible things that we don't mean at times."
-    sc "On dit tous parfois des choses horribles qu’on ne pense pas."
+    sc "Ça nous arrive tous de dire des choses horribles qu’on ne pense pas."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:34
 translate french counselorconversation1_a11cad70:
 
     # sc "It seems like your father really loves you. He knows you didn't mean the things you said."
-    sc "On dirait que ton père t'aime vraiment. Il sait que tu ne pensais pas ce que tu as dit."
+    sc "Je crois que ton père t'aime vraiment. Il sait que tu ne pensais pas ce que tu as dit."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:35
 translate french counselorconversation1_ca81368e:
@@ -166,19 +166,19 @@ translate french counselorconversation1_b102cc1c:
 translate french counselorconversation1_d2e265a2:
 
     # sc "Keep your chin up and keep looking for him."
-    sc "Garde la tête haute et continue à le chercher."
+    sc "Garde la tête haute et continue à chercher."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:40
 translate french counselorconversation1_c59127f2:
 
     # "I wipe my eyes, a little embarrassed that I had cried in front of her."
-    "Je m'essuie les yeux, un peu gênée d'avoir pleuré devant elle."
+    "Je m'essuie les yeux, un peu gêné d'avoir pleuré devant elle."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:41
 translate french counselorconversation1_9b73ec6c:
 
     # "I haven't ever really sat down with somebody and poured out my thoughts about my dad."
-    "Je ne m'étais jamais vraiment assise avec quelqu'un pour lui confier mes pensées au sujet de mon père."
+    "Je n'avais jamais pris le temps de m'asseoir et de confier à quelqu'un mes pensées au sujet de mon père."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:42
 translate french counselorconversation1_0d136ca5:
@@ -220,7 +220,7 @@ translate french counselorconversation1_1886e845:
 translate french counselorconversation1_fa6f2867:
 
     # pc "I'm sure I will. This was good for me."
-    pc "Je n'y manquerai pas. Ça m'a fait du bien."
+    pc "J'y manquerai pas. Ça m'a fait du bien."
 
 # game/Scenes/CounselorChats/Conversations/1 - Missing Father.rpy:50
 translate french counselorconversation1_56b6e989:
