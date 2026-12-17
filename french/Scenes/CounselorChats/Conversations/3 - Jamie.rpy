@@ -4,13 +4,13 @@
 translate french counselorconversation3_535998b2:
 
     # pc "There's this girl that lives next door to me, Jamie."
-    pc "Il y a cette fille qui habite à côté de chez moi, Jamie."
+    pc "Il y a une fille qui habite à côté de chez moi, Jamie."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:10
 translate french counselorconversation3_dcfcdfa2:
 
     # pc "I can't get her out of my mind."
-    pc "Je n’arrive pas à la sortir de ma tête."
+    pc "Je n’arrive pas à me la sortir de la tête."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:11
 translate french counselorconversation3_bee654f7:
@@ -22,13 +22,13 @@ translate french counselorconversation3_bee654f7:
 translate french counselorconversation3_abd0877e:
 
     # pc "Yeah, but there's more to it than that."
-    pc "Ouais, mais c'est plus que ça."
+    pc "Ouais, mais c'est pas tout."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:13
 translate french counselorconversation3_c5ac6fea:
 
     # pc "We have a history. We dated when we were younger, but then I hurt her."
-    pc "On a un passé ensemble. On est sortis ensemble quand on était plus jeunes, mais ensuite je lui ai fait du mal."
+    pc "On a un passif. On est sortis ensemble quand on était plus jeunes, mais ensuite je lui ai fait du mal."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:14
 translate french counselorconversation3_3b37105b:
@@ -46,7 +46,7 @@ translate french counselorconversation3_83b99294:
 translate french counselorconversation3_af5378b6:
 
     # pc "Do you know what I mean?"
-    pc "Tu vois ce que je veux dire ?"
+    pc "Vous voyez ce que je veux dire ?"
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:19
 translate french counselorconversation3_eec64a34:
@@ -58,7 +58,7 @@ translate french counselorconversation3_eec64a34:
 translate french counselorconversation3_de5061cc:
 
     # pc "Exactly! I remember hanging out with her when we were younger, but both of us have changed so much it's sort of like remembering a movie."
-    pc "Exactement ! Je me souviens de nos moments ensemble quand on était plus jeunes, mais on a tellement changé tous les deux que c'est un peu comme se souvenir d'un film."
+    pc "Exactement ! Je me souviens de nos moments ensemble à l'époque, mais on a tellement changé tous les deux, c'est un peu comme se souvenir d'un film."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:21
 translate french counselorconversation3_a7dabb45:
@@ -82,13 +82,13 @@ translate french counselorconversation3_65acc085:
 translate french counselorconversation3_46d1797b:
 
     # pc "What happened before isn't holding our relationship back at all. It's really like we just skipped the first couple of levels, you know? Because we already did them."
-    pc "Ce qui s'est passé avant ne freine pas du tout notre relation. C'est vraiment comme si on avait sauté les deux premiers niveaux, tu vois ? Parce qu'on les a déjà franchis."
+    pc "Ce qui s'est passé avant ne freine pas du tout notre relation. C'est comme si on avait sauté les premiers niveaux... parce qu'on les a déjà passés, vous voyez ?."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:25
 translate french counselorconversation3_abd28437:
 
     # sc "So things are getting serious with her?"
-    sc "Alors, ça devient sérieux avec elle ?"
+    sc "Donc ça devient sérieux avec elle ?"
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:26
 translate french counselorconversation3_ee1883b8:
@@ -100,13 +100,13 @@ translate french counselorconversation3_ee1883b8:
 translate french counselorconversation3_d72f2f51:
 
     # sc "Companionship is good. You should have somebody in your life that you can rely on."
-    sc "C'est bien d'avoir de la compagnie. Tu devrais avoir quelqu'un dans ta vie sur qui tu peux compter."
+    sc "C'est bien d'avoir quelqu'un dans sa vie. C'est important de pouvoir compter sur quelqu'un."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:28
 translate french counselorconversation3_7d69eb5d:
 
     # sc "Somebody who makes you happy."
-    sc "Quelqu'un qui te rend heureuse."
+    sc "Quelqu'un qui te rend heureux."
 
 # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:30
 translate french counselorconversation3_1487ed22:
@@ -168,9 +168,9 @@ translate french strings:
 
     # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:33
     old "Are you okay?"
-    new "Tu vas bien ?"
+    new "Vous allez bien ?"
 
     # game/Scenes/CounselorChats/Conversations/3 - Jamie.rpy:37
     old "Yeah, she makes me happy."
-    new "Oui, elle me rend heureuse."
+    new "C'est vrai, elle me rend heureux."
 
