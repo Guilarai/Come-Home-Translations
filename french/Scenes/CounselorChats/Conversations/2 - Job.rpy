@@ -22,7 +22,7 @@ translate french counselorconversation2_15449af2:
 translate french counselorconversation2_0537ae16:
 
     # sc "That sounds exciting. Are you interested in going into law?"
-    sc "Ça a l'air passionnant. Ça te dit de te lancer dans le droit ?"
+    sc "Ça a l'air passionnant. Tu veux te lancer dans le droit ?"
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:12
 translate french counselorconversation2_bb5e700a:
@@ -70,19 +70,19 @@ translate french counselorconversation2_d644469d:
 translate french counselorconversation2_c701f144:
 
     # pc "Ah well. I love engineering and quantum physics too."
-    pc "Ah bon. J'adore aussi l'ingénierie et la physique quantique."
+    pc "Oh, tant pis. J'adore aussi l'ingénierie et la physique quantique."
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:21
 translate french counselorconversation2_8293c8e7:
 
     # sc "I mean, who doesn't?"
-    sc "Je veux dire, qui ne les aime pas ?"
+    sc "C'est vrai, qui n'aime pas ça ?"
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:22
 translate french counselorconversation2_d27ac593:
 
     # pc "Are you making fun of me?"
-    pc "Tu te moques de moi ?"
+    pc "Vous vous moquez de moi ?"
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:23
 translate french counselorconversation2_1685e310:
@@ -94,13 +94,13 @@ translate french counselorconversation2_1685e310:
 translate french counselorconversation2_5a25c4b7:
 
     # sc "What kind of counselor would I be if I made fun of my clients?"
-    sc "Quel genre de conseillère serais-je si je me moquais de mes clients ?"
+    sc "Quel genre de conseillère je serais si je me moquais de mes clients ?"
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:28
 translate french counselorconversation2_73250de8:
 
     # sc "See, and I'm a good counselor, so I don't do that."
-    sc "Tu vois, je suis une bonne conseillère, donc je ne fais pas ça."
+    sc "Tu vois, et je suis une bonne conseillère, donc je ne fais pas ça."
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:31
 translate french counselorconversation2_f034598f:
@@ -112,7 +112,7 @@ translate french counselorconversation2_f034598f:
 translate french counselorconversation2_8fb63d7d:
 
     # pc "You're cute."
-    pc "Tu es mignon."
+    pc "Tu es jolie."
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:34
 translate french counselorconversation2_a8602269:
@@ -136,7 +136,7 @@ translate french counselorconversation2_d62552b9:
 translate french counselorconversation2_1b784c07:
 
     # sc "Bye, [pcname]."
-    sc "Salut, [pcname]."
+    sc "Au revoir, [pcname]."
 
 # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:38
 translate french counselorconversation2_e4b88e88:
@@ -148,9 +148,9 @@ translate french strings:
 
     # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:26
     old "Not a very good one"
-    new "Pas très bonne"
+    new "Une conseillère pas très bonne"
 
     # game/Scenes/CounselorChats/Conversations/2 - Job.rpy:29
     old "A cute one"
-    new "Une mignonne"
+    new "Une jolie conseillère"
 
