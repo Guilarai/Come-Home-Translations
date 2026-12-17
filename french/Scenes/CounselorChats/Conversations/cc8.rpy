@@ -4,7 +4,7 @@
 translate french cc8_5b0e6d4a:
 
     # pc "So there has been this woman that I'm really interested in, but she's married."
-    pc "Il y a donc cette femme qui m'intéresse vraiment, mais elle est mariée."
+    pc "Il y a une femme qui me plaît vraiment, mais elle est mariée."
 
 # game/Scenes/CounselorChats/Conversations/cc8.rpy:11
 translate french cc8_06a6d2ce:
@@ -28,25 +28,25 @@ translate french cc8_14c2691e:
 translate french cc8_4a9ce1c7:
 
     # sc "There would be a lot of drama, which is never good for your mental health."
-    sc "Ça créerait beaucoup de drames, ce qui n’est jamais bon pour ta santé mentale."
+    sc "Ça ferait beaucoup de cinéma, et ce n’est jamais bon pour la santé mentale."
 
 # game/Scenes/CounselorChats/Conversations/cc8.rpy:16
 translate french cc8_1a15b947:
 
     # sc "There's really no good outcome when you put yourself into a situation like that."
-    sc "Il n’y a vraiment aucune issue positive quand on se met dans une situation comme celle-là."
+    sc "Il n’y a pas vraiment de bonne issue quand on se met dans une situation comme celle-là."
 
 # game/Scenes/CounselorChats/Conversations/cc8.rpy:17
 translate french cc8_0b5179eb:
 
     # pc "But it really seems like she might be interested in me too."
-    pc "Mais on dirait vraiment qu’elle pourrait être intéressée par moi aussi."
+    pc "Mais j'ai vraiment l'impression que je lui plais peut-être aussi."
 
 # game/Scenes/CounselorChats/Conversations/cc8.rpy:19
 translate french cc8_66109c90:
 
     # sc "Maybe she is."
-    sc "Peut-être qu’elle l’est."
+    sc "Peut-être que c'est le cas."
 
 # game/Scenes/CounselorChats/Conversations/cc8.rpy:20
 translate french cc8_7073a90c:
@@ -64,7 +64,7 @@ translate french cc8_9b3ff4be:
 translate french cc8_c5cc84b4:
 
     # sc "But it wouldn't be good for you. It couldn't ever go anywhere and it would only lead to heartache and drama."
-    sc "Mais ce ne serait pas bon pour toi. Ça ne mènerait nulle part et ça ne ferait que te causer du chagrin et des drames."
+    sc "Mais ce ne serait pas bon pour toi. Ça ne mènerait nulle part et ça ne ferait que te causer du chagrin."
 
 # game/Scenes/CounselorChats/Conversations/cc8.rpy:27
 translate french cc8_b6e887ea:
@@ -76,7 +76,7 @@ translate french cc8_b6e887ea:
 translate french cc8_969bb546:
 
     # pc "I'm not talking about the woman divorcing her husband and marrying me or anything."
-    pc "Je ne parle pas de la femme qui divorce de son mari pour m’épouser ou quoi que ce soit du genre."
+    pc "Comprenez-moi, je ne veux pas que la femme divorce de son mari pour m’épouser ou quoi que ce soit du genre."
 
 # game/Scenes/CounselorChats/Conversations/cc8.rpy:30
 translate french cc8_8988ac6f:
@@ -130,7 +130,7 @@ translate french strings:
 
     # game/Scenes/CounselorChats/Conversations/cc8.rpy:25
     old "Maybe it would be worth it"
-    new "Ça vaudrait peut-être le coup"
+    new "Ça vaudrait peut-être quand même le coup"
 
     # game/Scenes/CounselorChats/Conversations/cc8.rpy:28
     old "I just want to have sex with her"
@@ -138,5 +138,5 @@ translate french strings:
 
     # game/Scenes/CounselorChats/Conversations/cc8.rpy:34
     old "You're probably right"
-    new "Tu as probablement raison"
+    new "Vous avez sûrement raison"
 
