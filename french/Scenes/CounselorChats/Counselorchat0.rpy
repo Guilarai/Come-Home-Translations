@@ -22,7 +22,7 @@ translate french counselorchat0_bd30ead8:
 translate french counselorchat0_623b860f:
 
     # "She went back to the front of the class and I sat down in my chair to look at the note."
-    "Elle est retournée devant la classe et je me suis assis sur ma chaise pour lire le mot."
+    "Elle retourne au tableau, et je m'asseois sur ma chaise pour lire le mot."
 
 # game/Scenes/CounselorChats/Counselorchat0.rpy:14
 translate french counselorchat0_f951836e:
@@ -64,7 +64,7 @@ translate french counselorchat0_077f0024:
 translate french counselorchat0_e90ba47d:
 
     # "\"- Gertrude Spann, Student Counselor, Skyhill College.\""
-    "« – Gertrude Spann, conseillère d’orientation, Skyhill College. »"
+    "« – Gertrude Spann, conseillère d’orientation, université de Skyhill. »"
 
 # game/Scenes/CounselorChats/Counselorchat0.rpy:21
 translate french counselorchat0_62e8d668:
