@@ -34,7 +34,7 @@ translate french strings:
 
     # game/Scenes/Dana/DanaConversation/danaconversation.rpy:21
     old "Where have you traveled?"
-    new "Où as-tu voyagé ?"
+    new "Où as-tu voyagée ?"
 
     # game/Scenes/Dana/DanaConversation/danaconversation.rpy:25
     old "Do you have any regrets?"
