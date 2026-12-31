@@ -4,19 +4,19 @@
 translate french cc11_25d87ee2:
 
     # pc "Do you think that there are other worlds out there?"
-    pc "Tu penses qu'il existe d'autres mondes là-bas ?"
+    pc "Pensez-vous qu'il existe d'autres mondes ?"
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:13
 translate french cc11_ed533441:
 
     # sc "Do you mean like aliens?"
-    sc "Tu veux dire, comme des extraterrestres ?"
+    sc "Tu veux dire, des extraterrestres ?"
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:14
 translate french cc11_97ae54c7:
 
     # pc "No, like alternate universes."
-    pc "Non, comme des univers parallèles."
+    pc "Non, plutôt des univers parallèles."
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:16
 translate french cc11_2518c7b6:
@@ -34,7 +34,7 @@ translate french cc11_00ac60ef:
 translate french cc11_d27ac593:
 
     # pc "Are you making fun of me?"
-    pc "Tu te moques de moi ?"
+    pc "Vous vous moquez de moi ?"
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:20
 translate french cc11_f130e184:
@@ -46,31 +46,31 @@ translate french cc11_f130e184:
 translate french cc11_1037ea46:
 
     # pc "I guess you don't believe in alternate universes then?"
-    pc "Je suppose que tu ne crois pas aux univers parallèles, alors ?"
+    pc "Ça veut dire que vous n'y croyez pas ? Aux univers parallèles ?"
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:23
 translate french cc11_2cd92d5b:
 
     # sc "Not really. I feel like it's people being hopeful that there is something else out there."
-    sc "Pas vraiment. J'ai l'impression que c'est juste l'espoir des gens qu'il y ait autre chose là-bas."
+    sc "Pas vraiment. J'ai l'impression que c'est juste que les gens espèrent qu'il y a autre chose, ailleurs."
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:24
 translate french cc11_25b69d91:
 
     # sc "But in the end, I think that there is only one you and you only get one life, so it's best not to waste it by worrying about what else might be out there."
-    sc "Mais au final, je pense qu'il n'y a qu'un seul toi et que tu n'as qu'une seule vie, donc il vaut mieux ne pas la gâcher en s'inquiétant de ce qui pourrait exister ailleurs."
+    sc "Je pense qu'il n'y a qu'un seul soi et qu'on n'a qu'une seule vie, donc il vaut mieux ne pas la gâcher en s'inquiétant de ce qui pourrait exister ailleurs."
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:25
 translate french cc11_b393365f:
 
     # sc "But I really shouldn't even be saying things like that."
-    sc "Mais je ne devrais même pas dire des choses comme ça."
+    sc "Mais je ne devrais même pas tenir ce genre de discours."
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:27
 translate french cc11_7b90b1cf:
 
     # sc "You believe whatever you want to believe. Whatever makes you happy."
-    sc "Tu crois ce que tu veux croire. Tout ce qui te rend heureuse."
+    sc "Tu crois en ce en quoi tu veux croire. Tant que ça te rend heureux."
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:28
 translate french cc11_dde8fcc5:
@@ -82,7 +82,7 @@ translate french cc11_dde8fcc5:
 translate french cc11_5abf7872:
 
     # pc "It's okay. Thanks for being honest."
-    pc "Ce n'est pas grave. Merci d'être honnête."
+    pc "C'est pas grave. Merci d'être honnête."
 
 # game/Scenes/CounselorChats/Conversations/cc11.rpy:31
 translate french cc11_462749ab:
