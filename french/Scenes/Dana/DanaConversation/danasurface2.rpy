@@ -10,19 +10,19 @@ translate french danasurface2_adb78891:
 translate french danasurface2_69bf2a77:
 
     # cw "No, no pets."
-    cw "Non, pas d'animaux."
+    cw "Non, aucun."
 
 # game/Scenes/Dana/DanaConversation/danasurface2.rpy:16
 translate french danasurface2_f1e7f090:
 
     # cw "I wouldn't mind having a dog - a big one that I could hug and cuddle with."
-    cw "Ça ne me dérangerait pas d'avoir un chien – un gros chien que je pourrais serrer dans mes bras et câliner."
+    cw "Ça m'irait bien d'avoir un chien... un gros chien, que je pourrais serrer dans mes bras et papouiller."
 
 # game/Scenes/Dana/DanaConversation/danasurface2.rpy:17
 translate french danasurface2_72be5411:
 
     # cw "I had a big fluffy Great Pyrenees growing up named Khan. He was my favorite thing."
-    cw "Quand j'étais petite, j'avais un gros chien des Pyrénées tout doux qui s'appelait Khan. C'était mon préféré."
+    cw "Quand j'étais petite, j'avais un gros berger des Pyrénées, il était tout doux, il s'appelait Khan. Je l'adorais."
 
 # game/Scenes/Dana/DanaConversation/danasurface2.rpy:20
 translate french danasurface2_0084a7fa:
