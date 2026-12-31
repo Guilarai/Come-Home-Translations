@@ -100,7 +100,7 @@ translate french strings:
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:69
     old "I want to know more about you"
-    new "Je veux mieux te connaître"
+    new "Je veux en savoir plus sur toi"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:71
     old "Other worlds"
@@ -108,13 +108,13 @@ translate french strings:
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:73
     old "Can we meet outside of your office?"
-    new "On peut se voir en dehors de ton bureau ?"
+    new "On peut se voir en dehors de votre bureau ?"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:75
     old "What would you do if somebody found out about us?"
-    new "Que ferais-tu si quelqu'un découvrait notre relation ?"
+    new "Que feriez-vous si quelqu'un découvrait notre relation ?"
 
     # game/Scenes/CounselorChats/CounselorChat.rpy:77
     old "What do you do outside of work?"
-    new "Que fais-tu en dehors du travail ?"
+    new "Que faites-vous en dehors du travail ?"
 
