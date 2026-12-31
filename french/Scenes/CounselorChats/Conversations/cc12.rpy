@@ -4,7 +4,7 @@
 translate french cc12_3b0c080d:
 
     # pc "Can we meet outside of your office sometime?"
-    pc "On pourrait se voir en dehors de ton bureau un de ces jours ?"
+    pc "On pourrait se voir en dehors de votre bureau un de ces jours ?"
 
 # game/Scenes/CounselorChats/Conversations/cc12.rpy:13
 translate french cc12_ad23e3ba:
@@ -16,19 +16,19 @@ translate french cc12_ad23e3ba:
 translate french cc12_ce9fa18e:
 
     # sc "I have mixed feelings about that."
-    sc "J'ai des sentiments mitigés à ce sujet."
+    sc "Je suis très partagée à ce sujet."
 
 # game/Scenes/CounselorChats/Conversations/cc12.rpy:16
 translate french cc12_9f114806:
 
     # sc "On the one hand, it's dangerous to be doing things here, and I'd love to really let myself go with you, somewhere I wouldn't have to be quiet."
-    sc "D'un côté, c'est dangereux de faire des choses ici, et j'adorerais vraiment me laisser aller avec toi, quelque part où je n'aurais pas à me taire."
+    sc "D'un côté, c'est dangereux de faire des choses ici, et j'adorerais vraiment me laisser aller avec toi, ne pas avoir à me taire."
 
 # game/Scenes/CounselorChats/Conversations/cc12.rpy:18
 translate french cc12_6a8c7f47:
 
     # sc "On the other hand, having sex with you here is part of what makes all of this exciting for me."
-    sc "D'un autre côté, faire l'amour avec toi ici, c'est en partie ce qui rend tout ça excitant pour moi."
+    sc "D'un autre côté, faire l'amour avec toi ici, ça fait partie de ce qui rend tout ça excitant pour moi."
 
 # game/Scenes/CounselorChats/Conversations/cc12.rpy:20
 translate french cc12_fc7bd437:
@@ -52,7 +52,7 @@ translate french cc12_70317dbd:
 translate french cc12_f505bb91:
 
     # pc "You could come to my place. Or we could get a hotel or something?"
-    pc "Tu pourrais venir chez moi. Ou on pourrait aller à l'hôtel ou quelque chose comme ça ?"
+    pc "Vous pourriez venir chez moi. Ou on pourrait aller à l'hôtel ?"
 
 # game/Scenes/CounselorChats/Conversations/cc12.rpy:25
 translate french cc12_83ecd2e7:
@@ -100,7 +100,7 @@ translate french cc12_66b35acb:
 translate french cc12_984d8ab7:
 
     # sc "Bye, hun. Have a good day."
-    sc "Au revoir, chérie. Passe une bonne journée."
+    sc "Au revoir... passe une bonne journée."
 
 translate french strings:
 
