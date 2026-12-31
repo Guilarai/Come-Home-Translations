@@ -34,7 +34,7 @@ translate french cc15_08dbc19e:
 translate french cc15_648addea:
 
     # sc "Sometimes I'll go out with a friend, but most of the time I hike solo."
-    sc "Parfois je sors avec un ami, mais la plupart du temps je randonne en solo."
+    sc "Parfois je sors avec une amie, mais la plupart du temps je randonne en solo."
 
 # game/Scenes/CounselorChats/Conversations/cc15.rpy:20
 translate french cc15_4c629c48:
@@ -46,7 +46,7 @@ translate french cc15_4c629c48:
 translate french cc15_bff7388b:
 
     # sc "I like the quiet. Sometimes I'll go out to some empty, lonely place and read a book. "
-    sc "J'aime le calme. Parfois, je vais dans un endroit désert et isolé pour lire un livre."
+    sc "J'aime le calme. Parfois, je vais dans un endroit désert et isolé et je lis un livre."
 
 # game/Scenes/CounselorChats/Conversations/cc15.rpy:24
 translate french cc15_afb39967:
@@ -94,11 +94,11 @@ translate french cc15_9e66a7d7:
 translate french cc15_d2717b24:
 
     # "When our time is up, I leave her office and go to class."
-    "Quand notre temps est écoulé, je quitte son bureau et je vais en cours."
+    "Une fois que notre temps est écoulé, je quitte son bureau et je vais en cours."
 
 translate french strings:
 
     # game/Scenes/CounselorChats/Conversations/cc15.rpy:2
     old "To unlock this conversation you have to have had the conversation with Gertrude where you learn more about her personally."
-    new "Pour débloquer cette conversation, tu dois avoir eu la conversation avec Gertrude où tu en apprends davantage sur elle personnellement."
+    new "Pour débloquer cette conversation, tu dois avoir eu avec Gertrude la conversation où tu en apprends plus sur elle."
 
