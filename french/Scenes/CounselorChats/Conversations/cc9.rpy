@@ -4,7 +4,7 @@
 translate french cc9_98a0d46d:
 
     # pc "Who's your pretty receptionist out there?"
-    pc "C'est qui ta jolie réceptionniste là-bas ?"
+    pc "Qui est la jolie fille à l'accueil ?"
 
 # game/Scenes/CounselorChats/Conversations/cc9.rpy:10
 translate french cc9_c518d1b0:
@@ -28,7 +28,7 @@ translate french cc9_8c2c63b1:
 translate french cc9_e4733b74:
 
     # sc "She doesn't speak English very well and doesn't have many friends."
-    sc "Elle ne parle pas très bien anglais et n'a pas beaucoup d'amis."
+    sc "Elle ne parle pas très bien notre langue et n'a pas beaucoup d'amis."
 
 # game/Scenes/CounselorChats/Conversations/cc9.rpy:14
 translate french cc9_03ae4865:
@@ -76,19 +76,19 @@ translate french cc9_7402138e:
 translate french cc9_e9c3d02f:
 
     # pc "No, I wouldn't do that. I promise."
-    pc "Non, je ne ferais pas ça. Je te le promets."
+    pc "Non, je ne ferai pas ça. Je le jure."
 
 # game/Scenes/CounselorChats/Conversations/cc9.rpy:29
 translate french cc9_f88bb3aa:
 
     # sc "Okay, I'll talk to her. But you better behave."
-    sc "D'accord, je lui en parlerai. Mais tu ferais mieux de bien te comporter."
+    sc "D'accord, je lui en parlerai. Mais tu as intérêt à faire ce qu'il faut."
 
 # game/Scenes/CounselorChats/Conversations/cc9.rpy:33
 translate french cc9_81fb3a31:
 
     # sc "Oh, okay then."
-    sc "Oh, d'accord alors."
+    sc "Oh, bon, tant pis."
 
 # game/Scenes/CounselorChats/Conversations/cc9.rpy:36
 translate french cc9_73fa037f:
@@ -106,7 +106,7 @@ translate french strings:
 
     # game/Scenes/CounselorChats/Conversations/cc9.rpy:17
     old "Yes, I'd love to be her friend"
-    new "Oui, j'adorerais être son amie"
+    new "Oui, j'adorerais être son ami"
 
     # game/Scenes/CounselorChats/Conversations/cc9.rpy:23
     old "Yeah, she's really hot"
