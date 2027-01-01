@@ -10,13 +10,13 @@ translate french danaq4_93bacd33:
 translate french danaq4_6b67efaa:
 
     # pc "She hasn't said anything to me about it. Do you think she would care?"
-    pc "Elle ne m'en a pas parlé. Tu crois que ça l'intéresserait ?"
+    pc "Elle ne m'en a pas parlé. Tu crois qu'elle s'en soucie ?"
 
 # game/Scenes/Dana/DanaConversation/danaq4.rpy:17
 translate french danaq4_26c97420:
 
     # cw "Probably! She's so strict."
-    cw "Probablement ! Elle est tellement stricte."
+    cw "Peut-être bien, oui ! Elle est tellement stricte."
 
 # game/Scenes/Dana/DanaConversation/danaq4.rpy:18
 translate french danaq4_e21be69c:
@@ -34,19 +34,19 @@ translate french danaq4_b14300d9:
 translate french danaq4_22d4233b:
 
     # pc "Mrs. Mills really isn't that bad, you know?"
-    pc "Mme Mills n'est pas si terrible que ça, tu sais ?"
+    pc "Mme Mills n'est pas si terrible que ça, tu sais."
 
 # game/Scenes/Dana/DanaConversation/danaq4.rpy:25
 translate french danaq4_105e9399:
 
     # pc "I think she'd be a little more understanding. I don't think she'd fire us."
-    pc "Je pense qu'elle serait un peu plus compréhensive. Je ne crois pas qu'elle nous virerait."
+    pc "Je pense qu'elle serait un peu compréhensive. Je ne crois pas qu'elle nous virerait."
 
 # game/Scenes/Dana/DanaConversation/danaq4.rpy:26
 translate french danaq4_f8826d17:
 
     # cw "If you say so. She's always seemed pretty mean to me."
-    cw "Si tu le dis. Elle m'a toujours semblé assez méchante."
+    cw "Si tu le dis. Elle m'a toujours paru assez méchante."
 
 # game/Scenes/Dana/DanaConversation/danaq4.rpy:27
 translate french danaq4_b63ff6eb:
@@ -88,7 +88,7 @@ translate french danaq4_52d7409a:
 translate french danaq4_9fe5788c:
 
     # cw "We've been too reckless. It's been fun, but we have to be more careful."
-    cw "On a été trop imprudents. C'était sympa, mais on doit faire plus attention."
+    cw "On a été trop imprudents. J'aime ce qu'on fait, mais on doit faire plus attention."
 
 # game/Scenes/Dana/DanaConversation/danaq4.rpy:38
 translate french danaq4_390b4a1e:
@@ -112,7 +112,7 @@ translate french strings:
 
     # game/Scenes/Dana/DanaConversation/danaq4.rpy:22
     old "She's not that bad"
-    new "Elle n'est pas si méchante que ça."
+    new "Elle n'est pas si méchante que ça"
 
     # game/Scenes/Dana/DanaConversation/danaq4.rpy:32
     old "We'll make sure she doesn't find out"
