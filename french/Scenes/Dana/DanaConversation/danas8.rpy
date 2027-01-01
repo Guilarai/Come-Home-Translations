@@ -4,19 +4,19 @@
 translate french danas8_8774d64a:
 
     # cw "I do, actually."
-    cw "En fait, si."
+    cw "Oui, figure-toi."
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:17
 translate french danas8_8a8c92c3:
 
     # cw "Terry keeps pushing me to \"find something better,\" but honestly, I'm happy with this."
-    cw "Terry n'arrête pas de me pousser à « trouver quelque chose de mieux », mais honnêtement, je suis contente comme ça."
+    cw "Terry n'arrête pas de me pousser à « trouver mieux », mais honnêtement, je suis contente comme ça."
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:19
 translate french danas8_ae9c20ed:
 
     # cw "Not everybody needs to be a lawyer, or a doctor, or something, you know?"
-    cw "Tout le monde n'a pas besoin d'être avocat, médecin ou autre, tu vois ?"
+    cw "Tout le monde n'est pas obligé d'être avocat, ou médecin, ou quoi que ce soit, tu vois ?"
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:21
 translate french danas8_00585db1:
@@ -34,7 +34,7 @@ translate french danas8_1c19c061:
 translate french danas8_44f35272:
 
     # cw "Organizing files, arranging schedules, taking notes."
-    cw "Organiser des dossiers, gérer les plannings, prendre des notes."
+    cw "Organiser des dossiers, gérer des plannings, prendre des notes."
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:24
 translate french danas8_aad0cd40:
@@ -46,25 +46,25 @@ translate french danas8_aad0cd40:
 translate french danas8_35c4d2dc:
 
     # cw "In fact, several clients have told me that the reason they come back to this firm is entirely because of me."
-    cw "En fait, plusieurs clients m’ont dit que s’ils revenaient dans ce cabinet, c’était uniquement grâce à moi."
+    cw "En fait, plusieurs clients m’ont dit que s’ils revenaient dans ce cabinet, c’était uniquement pour moi."
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:27
 translate french danas8_b4982bed:
 
     # cw "I don't know if they're being serious or not, but it's nice to hear anyway."
-    cw "Je ne sais pas s’ils sont sérieux ou pas, mais ça fait plaisir à entendre quand même."
+    cw "Je ne sais pas s’ils le disent sérieusement, mais ça fait quand même plaisir à entendre."
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:29
 translate french danas8_9ba8f65c:
 
     # cw "I know that it's not rocket science or anything, but I'm a good secretary."
-    cw "Je sais que ce n'est pas sorcier, mais je suis une bonne secrétaire."
+    cw "Je sais que ce n'est pas non plus sorcier, mais je suis une bonne secrétaire."
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:31
 translate french danas8_444c1db6:
 
     # cw "Anyway, I like my job. I'm not interested in finding something \"better\"."
-    cw "En tout cas, j'aime mon travail. Je ne cherche pas à trouver quelque chose de « mieux »."
+    cw "En tout cas, j'aime mon travail. Je ne cherche pas à trouver « mieux »."
 
 # game/Scenes/Dana/DanaConversation/danas8.rpy:33
 translate french danas8_358040bb:
@@ -82,5 +82,5 @@ translate french danas8_50de24e7:
 translate french danas8_52c5e271:
 
     # cw "So I'll probably stay here just as long as they'll have me."
-    cw "Je vais donc probablement rester ici tant qu'ils voudront bien de moi."
+    cw "Donc je vais sûrement rester ici tant qu'on voudra bien de moi."
 
