@@ -40,13 +40,13 @@ translate french danaq3_ae871f39:
 translate french danaq3_d40754c6:
 
     # cw "Yeah. That's probably partially because of me talking about how... gifted you are."
-    cw "Oui. C’est probablement en partie parce que je lui ai dit à quel point… tu es doué."
+    cw "Oui. C’est probablement en partie parce que je lui ai dit que tu es… gâté par la nature."
 
 # game/Scenes/Dana/DanaConversation/danaq3.rpy:24
 translate french danaq3_7005c7cb:
 
     # pc "Well you don't have to worry. I wasn't thinking about sleeping with her or anything. I wouldn't do that to you."
-    pc "Eh bien, tu n’as pas à t’inquiéter. Je ne pensais pas à coucher avec elle ou quoi que ce soit. Je ne te ferais pas ça."
+    pc "Eh bien, ne te fais pas de souci. Je ne pensais pas à coucher avec elle ou quoi que ce soit. Je ne te ferais pas ça."
 
 # game/Scenes/Dana/DanaConversation/danaq3.rpy:26
 translate french danaq3_814473b0:
@@ -58,7 +58,7 @@ translate french danaq3_814473b0:
 translate french danaq3_f4f544ad:
 
     # cw "I trust you both."
-    cw "Je vous fais confiance à tous les deux."
+    cw "J'ai confiance en vous deux."
 
 # game/Scenes/Dana/DanaConversation/danaq3.rpy:29
 translate french danaq3_3d3f3548:
@@ -106,7 +106,7 @@ translate french danaq3_35b7fec4:
 translate french danaq3_7e6d2d92:
 
     # cw "I just want all the sex all the time."
-    cw "Je veux juste du sexe tout le temps."
+    cw "Je veux tout le sexe que je peux trouver."
 
 # game/Scenes/Dana/DanaConversation/danaq3.rpy:43
 translate french danaq3_0dc68867:
@@ -118,7 +118,7 @@ translate french danaq3_0dc68867:
 translate french danaq3_ff4691b9:
 
     # cw "You have enough there to share, I think."
-    cw "Tu en as assez à partager, je pense."
+    cw "Tu en as assez pour partager, je pense."
 
 # game/Scenes/Dana/DanaConversation/danaq3.rpy:45
 translate french danaq3_45b9ae2b:
@@ -142,7 +142,7 @@ translate french danaq3_ea52831d:
 translate french danaq3_70960bed:
 
     # cw "Oh man, you have no idea. Liz and I are going to blow your mind."
-    cw "Oh mec, t’as pas idée. Liz et moi, on va te faire perdre la tête."
+    cw "Oh, tu n’as pas idée. Liz et moi, on va te faire perdre la tête."
 
 # game/Scenes/Dana/DanaConversation/danaq3.rpy:53
 translate french danaq3_fc8903d7:
@@ -154,13 +154,13 @@ translate french danaq3_fc8903d7:
 translate french danaq3_464ac2a7:
 
     # cw "I'll just keep you all to myself then."
-    cw "Je vais juste vous garder pour moi alors."
+    cw "Je vais juste te garder pour moi alors."
 
 translate french strings:
 
     # game/Scenes/Dana/DanaConversation/danaq3.rpy:32
     old "That sounds hot as fuck"
-    new "Ça a l'air super excitant."
+    new "Ça a l'air super excitant"
 
     # game/Scenes/Dana/DanaConversation/danaq3.rpy:51
     old "I'm not really into her like that"
