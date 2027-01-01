@@ -4,7 +4,7 @@
 translate french danap8_413d70c8:
 
     # cw "Yeah, I'd like to have one or two."
-    cw "Oui, j’aimerais en avoir un ou deux."
+    cw "Oui, j'en voudrais bien un ou deux."
 
 # game/Scenes/Dana/DanaConversation/danap8.rpy:16
 translate french danap8_985d9d15:
@@ -22,7 +22,7 @@ translate french danap8_238278d2:
 translate french danap8_2982c3ce:
 
     # cw "You definitely might be."
-    cw "Tu pourrais bien l’être."
+    cw "Ça se pourrait bien."
 
 # game/Scenes/Dana/DanaConversation/danap8.rpy:21
 translate french danap8_a2b88d2a:
@@ -34,19 +34,19 @@ translate french danap8_a2b88d2a:
 translate french danap8_cd651e02:
 
     # cw "With Terry, I already feel like I've been taking care of a child for the last few years."
-    cw "Avec Terry, j’ai déjà l’impression de m’occuper d’un enfant depuis quelques années."
+    cw "Avec Terry, j’ai déjà l’impression d'avoir passé les dernières années à m’occuper d’un enfant."
 
 # game/Scenes/Dana/DanaConversation/danap8.rpy:25
 translate french danap8_02ee97e9:
 
     # cw "I need a break. I don't want to be a wife or a mom right now."
-    cw "J’ai besoin d’une pause. Je ne veux pas être une épouse ou une maman pour l’instant."
+    cw "J’ai besoin d’une pause. Pour l'instant, je n'ai pas envie d'être une épouse ou une mère."
 
 # game/Scenes/Dana/DanaConversation/danap8.rpy:27
 translate french danap8_5db10a9b:
 
     # cw "I just want to be Dana."
-    cw "Je veux juste être Dana."
+    cw "J'ai juste envie d'être Dana."
 
 # game/Scenes/Dana/DanaConversation/danap8.rpy:28
 translate french danap8_d83c8e41:
@@ -70,11 +70,11 @@ translate french danap8_1609e316:
 translate french danap8_16f3b8a0:
 
     # cw "Yeah, I could picture a life with you."
-    cw "Oui, je pourrais m'imaginer une vie avec toi."
+    cw "Oui, je m'imagine bien une vie avec toi."
 
 # game/Scenes/Dana/DanaConversation/danap8.rpy:35
 translate french danap8_b1ca2907:
 
     # pc "Sounds like a plan."
-    pc "Ça me semble être un bon plan."
+    pc "J'en suis ravi."
 
