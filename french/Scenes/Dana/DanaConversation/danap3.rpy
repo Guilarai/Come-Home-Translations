@@ -4,19 +4,19 @@
 translate french danap3_cba2cdc3:
 
     # cw "The file room?"
-    cw "La salle des archives ?"
+    cw "Les archives ?"
 
 # game/Scenes/Dana/DanaConversation/danap3.rpy:17
 translate french danap3_4ea1721f:
 
     # cw "What do you mean?"
-    cw "Que veux-tu dire ?"
+    cw "Qu'est-ce que tu veux dire ?"
 
 # game/Scenes/Dana/DanaConversation/danap3.rpy:19
 translate french danap3_3e3ecbcf:
 
     # cw "Oh, use the file room... like that."
-    cw "Oh, utiliser la salle des archives... comme ça."
+    cw "Oh, utiliser les archives... comme {i}ça{/i}."
 
 # game/Scenes/Dana/DanaConversation/danap3.rpy:20
 translate french danap3_5362424d:
@@ -40,7 +40,7 @@ translate french danap3_b291a1a3:
 translate french danap3_32b76a01:
 
     # cw "It's kind of sexy actually, in a weird naughty way."
-    cw "En fait, c'est plutôt sexy, d'une manière un peu coquine."
+    cw "En fait, c'est plutôt sexy, même un peu coquin."
 
 # game/Scenes/Dana/DanaConversation/danap3.rpy:26
 translate french danap3_31c1db68:
@@ -58,23 +58,23 @@ translate french danap3_4c056f9a:
 translate french danap3_99703850:
 
     # cw "Hah, it's bad, I know, but you don't have to act so shocked."
-    cw "Hah, c'est mal, je sais, mais t'as pas besoin d'avoir l'air si choqué."
+    cw "Haha, c'est mal, je sais, mais t'es pas obligé d'avoir l'air si choqué."
 
 # game/Scenes/Dana/DanaConversation/danap3.rpy:30
 translate french danap3_51c5d13b:
 
     # pc "It's not bad, just unexpected."
-    pc "C'est pas mal, c'est juste inattendu."
+    pc "Non, c'est pas mal, c'est juste inattendu."
 
 # game/Scenes/Dana/DanaConversation/danap3.rpy:32
 translate french danap3_062974c8:
 
     # cw "Well I've always had a bit of a sexual appetite, and since I'm not getting anything at home, I use this opportunity when I can."
-    cw "Bon, j'ai toujours eu un petit appétit sexuel, et comme je n'ai rien à la maison, je profite de l'occasion quand je peux."
+    cw "Tu vois, j'ai toujours eu un certain appétit, et comme je n'ai rien à la maison, je profite de l'occasion quand je peux."
 
 # game/Scenes/Dana/DanaConversation/danap3.rpy:33
 translate french danap3_58c034ae:
 
     # cw "Anyway, we shouldn't be talking about this stuff."
-    cw "Bref, on devrait pas parler de ça."
+    cw "Bref, on ne devrait pas parler de ça."
 
