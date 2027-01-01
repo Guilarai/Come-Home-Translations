@@ -4,7 +4,7 @@
 translate french danap4_05b0b093:
 
     # cw "Oh man... just going on an actual date is nice."
-    cw "Oh là là... c'est juste sympa d'avoir un vrai rendez-vous."
+    cw "Haha, tu sais... rien qu'un rencard, c'est bien."
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:16
 translate french danap4_dd5b5197:
@@ -16,7 +16,7 @@ translate french danap4_dd5b5197:
 translate french danap4_5f1db190:
 
     # pc "Terry never took you on dates?"
-    pc "Terry ne t’a jamais emmenée en rendez-vous ?"
+    pc "Tu n'as jamais eu de rendez-vous avec Terry ?"
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:19
 translate french danap4_d5a0ac1b:
@@ -28,13 +28,13 @@ translate french danap4_d5a0ac1b:
 translate french danap4_43018d3c:
 
     # cw "But, my dream date?"
-    cw "Mais, mon rendez-vous de rêve ?"
+    cw "Mais, mon rencard de rêve ?"
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:23
 translate french danap4_477de905:
 
     # cw "I want to go somewhere fancy. Some place expensive."
-    cw "Je veux aller dans un endroit chic. Un endroit cher."
+    cw "Je voudrais aller dans un endroit chic. Un endroit cher."
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:24
 translate french danap4_6dfeb345:
@@ -70,25 +70,25 @@ translate french danap4_8c7bb506:
 translate french danap4_0afbb744:
 
     # cw "Just somewhere really fancy."
-    cw "Juste un endroit vraiment chic."
+    cw "Donc juste, un endroit vraiment chic."
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:34
 translate french danap4_3e9b1b71:
 
     # cw "Expensive food. Somewhere I don't have to do the dishes afterwards."
-    cw "De la bonne bouffe. Un endroit où je n'ai pas à faire la vaisselle après."
+    cw "De la bonne nourriture. Un endroit où je n'ai pas à faire la vaisselle après."
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:36
 translate french danap4_814a825d:
 
     # cw "I've just never been pampered. I want that."
-    cw "Je n'ai tout simplement jamais été chouchoutée. C'est ce que je veux."
+    cw "Je n'ai tout simplement jamais été chouchoutée. C'est ce que je voudrais."
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:37
 translate french danap4_c200b1e6:
 
     # cw "I want to be treated good."
-    cw "Je veux qu'on me traite bien."
+    cw "Je veux être bien traitée."
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:38
 translate french danap4_2ddcc952:
@@ -100,7 +100,7 @@ translate french danap4_2ddcc952:
 translate french danap4_19115532:
 
     # cw "I'm really not that high-maintenance, I promise!"
-    cw "Je ne suis vraiment pas si exigeante, je te le promets !"
+    cw "Je ne suis pas si exigeante que ça, promis !"
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:41
 translate french danap4_49c5d364:
@@ -118,7 +118,7 @@ translate french danap4_9e9086ea:
 translate french danap4_d3c8af64:
 
     # cw "Really though. I'm happy just going out anywhere."
-    cw "Sérieusement. Je suis contente rien qu’en sortant n’importe où."
+    cw "Mais sérieusement. Je serais contente de sortir, peu importe où."
 
 # game/Scenes/Dana/DanaConversation/danap4.rpy:45
 translate french danap4_6933031f:
