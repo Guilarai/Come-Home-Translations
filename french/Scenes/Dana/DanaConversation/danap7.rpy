@@ -10,25 +10,25 @@ translate french danap7_8bb004fc:
 translate french danap7_65cff493:
 
     # cw "I don't think he would do anything, but I didn't think he would ever hit me either."
-    cw "Je ne pense pas qu'il ferait quoi que ce soit, mais je ne pensais pas non plus qu'il me frapperait un jour."
+    cw "Je ne pense pas qu'il va me faire quoi que ce soit, mais bon, je ne pensais pas non plus qu'un jour il me frapperait."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:18
 translate french danap7_795ff652:
 
     # cw "He's obviously more violent than I thought he was."
-    cw "Il est visiblement plus violent que je ne le pensais."
+    cw "Il est manifestement plus violent que je pensais."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:20
 translate french danap7_5b958a41:
 
     # cw "So yeah, there's this little fear in the back of my mind that he'll come after me again."
-    cw "Alors oui, j’ai cette petite crainte au fond de moi qu’il s’en prenne à nouveau à moi."
+    cw "Alors oui, j’ai au fond de moi cette petite crainte qu’il s’en prenne à nouveau à moi."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:21
 translate french danap7_8886e106:
 
     # cw "Or that he'll call work and tell Mrs. Mills about our relationship and she'll fire me over it."
-    cw "Ou qu’il appelle au travail et parle à Mme Mills de notre relation, et qu’elle me licencie à cause de ça."
+    cw "Ou qu’il appelle au travail pour parler à Mme Mills de notre relation, et qu’elle me vire."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:22
 translate french danap7_5ec84979:
@@ -40,13 +40,13 @@ translate french danap7_5ec84979:
 translate french danap7_b6160319:
 
     # pc "I don't think she'd fire you."
-    pc "Je ne pense pas qu’elle te licencierait."
+    pc "Je ne pense pas qu’elle te virerait."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:25
 translate french danap7_3a09722d:
 
     # pc "You do too much work there. She'd fire me first. Or I'd just quit."
-    pc "Tu travailles trop dur là-bas. Elle me licencierait en premier. Ou alors je démissionnerais."
+    pc "Tu accomplis trop de choses. C'est moi qu'elle virerait. Ou alors je démissionnerais."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:26
 translate french danap7_607dcdf8:
@@ -58,7 +58,7 @@ translate french danap7_607dcdf8:
 translate french danap7_c29d12da:
 
     # cw "Like I said, he probably wouldn't do anything."
-    cw "Comme je l’ai dit, il ne ferait probablement rien."
+    cw "Comme j’ai dit, il ne fera probablement rien."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:30
 translate french danap7_c5b5ed91:
@@ -70,19 +70,19 @@ translate french danap7_c5b5ed91:
 translate french danap7_e8c6ff85:
 
     # pc "You probably should. You've been through some trauma."
-    pc "Tu devrais probablement. Tu as vécu un traumatisme."
+    pc "C'est une bonne idée. Tu as vécu un traumatisme."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:33
 translate french danap7_b879ed1d:
 
     # cw "Yeah, I guess I have."
-    cw "Oui, je suppose que oui."
+    cw "Oui, j'imagine."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:35
 translate french danap7_4ddb3132:
 
     # cw "I'll call somebody tomorrow."
-    cw "J’appellerai quelqu’un demain."
+    cw "Demain, j’appellerai quelqu’un."
 
 # game/Scenes/Dana/DanaConversation/danap7.rpy:36
 translate french danap7_f07574ec:
