@@ -58,7 +58,7 @@ translate french danas5_cf74209b:
 translate french danas5_0814c999:
 
     # cw "It was just awful. If you could imagine the most unromantic cruise trip vacation, this was worse."
-    cw "C’était tout simplement horrible. Si tu peux imaginer les vacances en croisière les moins romantiques qui soient, c’était pire que ça."
+    cw "Essaye d'imaginer les vacances en croisière les moins romantiques qui soient, et multiplie par mille. C’était horrible."
 
 # game/Scenes/Dana/DanaConversation/danas5.rpy:26
 translate french danas5_35431d61:
@@ -70,5 +70,5 @@ translate french danas5_35431d61:
 translate french danas5_120046db:
 
     # cw "Anyway, that's the only places I've ever been, besides here of course."
-    cw "Bref, ce sont les seuls endroits où je suis allée, à part ici bien sûr."
+    cw "Bref, voilà les seuls endroits où je suis allée, à part bien sûr Skyhill."
 
