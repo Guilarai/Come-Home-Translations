@@ -16,7 +16,7 @@ translate french danap2_61c472dd:
 translate french danap2_48472f67:
 
     # cw "They all live in Georgia for one, so we don't see each other very often. Just for holidays mostly."
-    cw "D’abord, ils vivent tous en Géorgie, donc on ne se voit pas très souvent. Surtout pendant les vacances."
+    cw "Déjà, ils vivent tous en Caroline du Sud, donc on ne se voit pas très souvent. En général, c'est pendant les vacances."
 
 # game/Scenes/Dana/DanaConversation/danapersonal2.rpy:15
 translate french danap2_d74c3d09:
@@ -28,7 +28,7 @@ translate french danap2_d74c3d09:
 translate french danap2_2902a9c2:
 
     # cw "We don't have a whole lot in common to talk about though."
-    cw "On n'a pas grand-chose en commun dont on puisse parler, par contre."
+    cw "On n'a pas grand-chose en commun de quoi parler, par contre."
 
 # game/Scenes/Dana/DanaConversation/danapersonal2.rpy:17
 translate french danap2_2f9ee344:
@@ -40,7 +40,7 @@ translate french danap2_2f9ee344:
 translate french danap2_ac8a1be7:
 
     # cw "I have a younger sister. Mom and Dad had her late, she's only 10."
-    cw "J'ai une petite sœur. Maman et papa l'ont eue tard, elle n'a que 10 ans."
+    cw "J'ai une petite sœur. Maman et Papa l'ont eue tard, elle n'a que 10 ans."
 
 # game/Scenes/Dana/DanaConversation/danapersonal2.rpy:20
 translate french danap2_99362f9a:
