@@ -10,7 +10,7 @@ translate french danap9_d41d8cd9:
 translate french danap9_eda97600:
 
     # cw "Wow. Um... big questions, huh?"
-    cw "Ouah. Euh... des questions importantes, hein ?"
+    cw "Ouah. Ah... les grandes questions, hein ?"
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:21
 translate french danap9_d41d8cd9_1:
@@ -22,7 +22,7 @@ translate french danap9_d41d8cd9_1:
 translate french danap9_339cff08:
 
     # cw "Okay..."
-    cw "D'accord..."
+    cw "Bien..."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:25
 translate french danap9_d41d8cd9_2:
@@ -34,7 +34,7 @@ translate french danap9_d41d8cd9_2:
 translate french danap9_8a4befc8:
 
     # cw "Well, I've been thinking about this a lot, actually."
-    cw "En fait, j’y ai beaucoup réfléchi."
+    cw "En fait, j’y ai beaucoup pensé."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:29
 translate french danap9_d41d8cd9_3:
@@ -58,7 +58,7 @@ translate french danap9_d41d8cd9_4:
 translate french danap9_360f2e4a:
 
     # cw "... but I also don't want to be all wishy-washy and lose you."
-    cw "... mais je ne veux pas non plus être indécis et te perdre."
+    cw "... mais je ne veux pas non plus être indécise et te perdre."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:36
 translate french danap9_d41d8cd9_5:
@@ -94,7 +94,7 @@ translate french danap9_d41d8cd9_7:
 translate french danap9_5bceff00:
 
     # cw "I don't want to make any long-term promises yet, but I do see a future with you."
-    cw "Je ne veux pas encore faire de promesses à long terme, mais je me vois bien un avenir avec toi."
+    cw "Je ne veux pas encore faire de promesses à long terme, mais je vois bien un avenir avec toi."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:46
 translate french danap9_d41d8cd9_8:
@@ -118,7 +118,7 @@ translate french danap9_d41d8cd9_9:
 translate french danap9_13083c76:
 
     # cw "I'll miss our file-room sessions, but if you had a different job, we could really make the relationship official."
-    cw "Nos moments dans la salle des archives vont me manquer, mais si tu avais un autre travail, on pourrait vraiment officialiser notre relation."
+    cw "Nos moments dans les archives vont me manquer, mais si tu avais un autre travail, on pourrait vraiment officialiser notre relation."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:54
 translate french danap9_d41d8cd9_10:
@@ -130,7 +130,7 @@ translate french danap9_d41d8cd9_10:
 translate french danap9_8aff1803:
 
     # cw "Maybe we could live together for a while? Test the waters a bit, you know?"
-    cw "On pourrait peut-être vivre ensemble pendant un moment ? Pour voir comment ça se passe, tu vois ?"
+    cw "On pourrait peut-être vivre ensemble pendant un moment ? Pour voir comment ça se passe ?"
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:58
 translate french danap9_d41d8cd9_11:
@@ -166,7 +166,7 @@ translate french danap9_d41d8cd9_13:
 translate french danap9_9fd1b1b7:
 
     # cw "Just not immediately, you know?"
-    cw "Mais pas tout de suite, tu vois ?"
+    cw "Mais pas tout de suite."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:69
 translate french danap9_d41d8cd9_14:
@@ -178,13 +178,13 @@ translate french danap9_d41d8cd9_14:
 translate french danap9_d62726e7:
 
     # cw "So that's where my mind is at right now. Does that sound okay to you?"
-    cw "Voilà où j’en suis en ce moment. Ça te va ?"
+    cw "Et donc voilà où j’en suis en ce moment. Ça te va ?"
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:71
 translate french danap9_85f72c56:
 
     # pc "Yeah, that sounds great. I mean, I'm not in a rush or anything."
-    pc "Oui, ça me va très bien. Je veux dire, je ne suis pas pressée ni rien."
+    pc "Oui, ça me va très bien. Après, je ne suis pas pressé ni rien."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:73
 translate french danap9_d41d8cd9_15:
@@ -202,7 +202,7 @@ translate french danap9_db06c254:
 translate french danap9_3e29c109:
 
     # pc "Yeah. Some."
-    pc "Oui. Quelques-uns."
+    pc "Oui. Quelques-unes."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:78
 translate french danap9_d41d8cd9_16:
@@ -226,7 +226,7 @@ translate french danap9_d41d8cd9_17:
 translate french danap9_9733ac7b:
 
     # cw "But I would be pretty sad if you decided to become exclusive with one of them and stopped seeing me."
-    cw "Mais je serais assez triste si tu décidais de t’engager exclusivement avec l’un d’entre eux et que tu arrêtais de me voir."
+    cw "Mais je serais assez triste si tu décidais de t’engager exclusivement avec une de ces personnes et que tu arrêtais de me fréquenter."
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:85
 translate french danap9_d41d8cd9_18:
@@ -250,7 +250,7 @@ translate french danap9_d41d8cd9_19:
 translate french danap9_4a1f8c4b:
 
     # cw "Maybe after graduation?"
-    cw "Peut-être après l’obtention du diplôme ?"
+    cw "Peut-être après ton diplôme ?"
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:92
 translate french danap9_d41d8cd9_20:
@@ -274,13 +274,13 @@ translate french danap9_d41d8cd9_21:
 translate french danap9_1a5de85d:
 
     # cw "So, after graduation, do you think you can decide if you want to be exclusive or not?"
-    cw "Alors, après l'obtention du diplôme, tu penses pouvoir décider si tu veux une relation exclusive ou non ?"
+    cw "Alors, après ton diplôme, tu penses pouvoir décider si tu veux une relation exclusive ou non ?"
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:98
 translate french danap9_fc96e7ee:
 
     # pc "After graduation?"
-    pc "Après l'obtention du diplôme ?"
+    pc "Après mon diplôme ?"
 
 # game/Scenes/Dana/DanaConversation/danap9.rpy:99
 translate french danap9_5b5be5de:
