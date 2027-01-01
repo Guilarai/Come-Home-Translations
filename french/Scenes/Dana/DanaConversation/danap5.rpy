@@ -4,19 +4,19 @@
 translate french danap5_38203f08:
 
     # cw "Remember that time you were under my desk?"
-    cw "Tu te souviens de la fois où tu étais sous mon bureau ?"
+    cw "Tu te souviens de la fois où tu es passé sous mon bureau ?"
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:17
 translate french danap5_17bea8c8:
 
     # cw "Using your mouth."
-    cw "À utiliser ta bouche."
+    cw "Et que tu as utilisé ta bouche."
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:18
 translate french danap5_319be646:
 
     # cw "That was my biggest sex fantasy for a long time."
-    cw "C’était mon plus grand fantasme sexuel depuis longtemps."
+    cw "Ça a été mon plus grand fantasme pendant longtemps."
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:19
 translate french danap5_9ed2e40f:
@@ -52,19 +52,19 @@ translate french danap5_2814365e:
 translate french danap5_f6f7a513:
 
     # cw "{i}Light{/i} bondage."
-    cw "{i}Du bondage léger{/i}."
+    cw "Du bondage {i}léger{/i}."
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:27
 translate french danap5_5fb40660:
 
     # cw "Like, maybe tie me to the bed and do what you want with me."
-    cw "Genre, m'attacher au lit et faire ce que tu veux de moi."
+    cw "Genre, m'attacher au lit et faire de moi ce que tu veux."
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:28
 translate french danap5_4444b4fa:
 
     # pc "That sounds like a fun night."
-    pc "Ça a l'air d'être une soirée sympa."
+    pc "Une bonne soirée en perspective."
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:29
 translate french danap5_8d9e3b71:
@@ -76,7 +76,7 @@ translate french danap5_8d9e3b71:
 translate french danap5_e3b9db3e:
 
     # pc "Do I want to tie you down and have my way with you?"
-    pc "Est-ce que j'ai envie de t'attacher et de faire ce que je veux de toi ?"
+    pc "Est-ce que j'ai envie de t'attacher et de faire de toi ce que je veux ?"
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:31
 translate french danap5_068422d1:
@@ -94,13 +94,13 @@ translate french danap5_964479b6:
 translate french danap5_5ba034ec:
 
     # cw "It's something that I've thought about doing a lot."
-    cw "C'est quelque chose auquel j'ai beaucoup pensé."
+    cw "J'ai souvent pensé à le faire."
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:36
 translate french danap5_32e942b0:
 
     # cw "But I've never been with a man that I trusted enough to do it with."
-    cw "Mais je n'ai jamais été avec un homme en qui j'avais suffisamment confiance pour le faire."
+    cw "Mais je n'ai jamais été avec un homme en qui j'avais suffisamment confiance."
 
 # game/Scenes/Dana/DanaConversation/danap5.rpy:38
 translate french danap5_91842c38:
