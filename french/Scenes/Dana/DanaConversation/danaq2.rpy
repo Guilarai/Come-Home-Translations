@@ -10,13 +10,13 @@ translate french danaq2_acbc7e1a:
 translate french danaq2_cd4394ee:
 
     # pc "I really don't know."
-    pc "Je ne sais vraiment pas."
+    pc "Je ne sais pas du tout."
 
 # game/Scenes/Dana/DanaConversation/danaq2.rpy:16
 translate french danaq2_c347cf32:
 
     # pc "I guess I'll probably be looking for a full-time job at a lab somewhere."
-    pc "Je pense que je vais probablement chercher un emploi à temps plein dans un laboratoire quelque part."
+    pc "Je pense que je vais chercher un poste à temps plein dans un laboratoire quelque part."
 
 # game/Scenes/Dana/DanaConversation/danaq2.rpy:18
 translate french danaq2_c048a14e:
@@ -40,7 +40,7 @@ translate french danaq2_55bfad52:
 translate french danaq2_43bbf96d:
 
     # pc "Or, there is another job at a smaller lab that I was offered. I might do that."
-    pc "Ou alors, on m'a proposé un poste dans un laboratoire plus petit. Je vais peut-être accepter."
+    pc "Ou sinon, il y a un poste qu'on m'a proposé dans un laboratoire plus petit. Je vais peut-être accepter."
 
 # game/Scenes/Dana/DanaConversation/danaq2.rpy:24
 translate french danaq2_fe225afa:
@@ -76,7 +76,7 @@ translate french danaq2_0d583ef7:
 translate french danaq2_a4b32207:
 
     # pc "Well yeah. You're welcome to come with me, wherever I go."
-    pc "Eh bien oui. Tu es la bienvenue si tu veux venir avec moi, où que j'aille."
+    pc "Eh bien ça me va. Tu es la bienvenue si tu veux venir avec moi, où que j'aille."
 
 # game/Scenes/Dana/DanaConversation/danaq2.rpy:33
 translate french danaq2_96bdf713:
@@ -100,11 +100,11 @@ translate french danaq2_88bcad55:
 translate french danaq2_756528de:
 
     # pc "I'm sure we can find a position that you'll fit into."
-    pc "Je suis sûre qu’on trouvera un poste qui te conviendra."
+    pc "Je suis sûre qu’on pourra te trouver une bonne position... professionnelle, bien sûr."
 
 # game/Scenes/Dana/DanaConversation/danaq2.rpy:39
 translate french danaq2_40ab0283:
 
     # cw "Probably. I am pretty flexible."
-    cw "Probablement. Je suis assez flexible."
+    cw "Oh, sûrement. Je suis assez flexible."
 
