@@ -4,73 +4,73 @@
 translate french danaq1_99fc1d8c:
 
     # cw "I've been wondering something. How did you get hired by Mrs. Mills in the first place?"
-    cw "Je me posais une question. Comment as-tu été embauchée par Mme Mills au départ ?"
+    cw "Je me demandais une chose. Comment tu t'es fait embaucher par Mme Mills ?"
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:15
 translate french danaq1_64c0ab66:
 
     # cw "I saw so many women go in there to interview with her and she turned them all down."
-    cw "J'ai vu tellement de femmes entrer là-bas pour passer un entretien avec elle et elle les a toutes refusées."
+    cw "J'ai vu tellement de femmes entrer dans ce bureau pour passer un entretien et elle les a toutes refusées."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:16
 translate french danaq1_d54edc42:
 
     # cw "But you go in for five minutes and she gives you the job, works with you on school hours, and even lets you drive one of the company cars."
-    cw "Mais tu y vas cinq minutes et elle te donne le poste, s'adapte à tes horaires scolaires, et te laisse même conduire une des voitures de la société."
+    cw "Mais tu y vas cinq minutes et elle te donne le poste, elle s'adapte à tes horaires de cours, elle te laisse même conduire une des voitures de la société."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:17
 translate french danaq1_dc94d298:
 
     # cw "It's pretty weird."
-    cw "C'est assez bizarre."
+    cw "C'est un peu bizarre."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:18
 translate french danaq1_b4025d52:
 
     # pc "I guess I make a good first impression."
-    pc "Je suppose que je fais bonne impression au premier abord."
+    pc "Je suppose que je fais de bonnes premières impressions."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:20
 translate french danaq1_6ef829be:
 
     # cw "Well, that's true."
-    cw "Eh bien, c'est vrai."
+    cw "Ça, c'est bien vrai."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:21
 translate french danaq1_20e8900d:
 
     # pc "She seemed like she was getting pretty desperate too."
-    pc "Elle avait l'air d'être assez désespérée, elle aussi."
+    pc "Et puis elle avait l'air d'avoir vraiment besoin de quelqu'un."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:23
 translate french danaq1_4b2324cd:
 
     # cw "Yeah, I think she's desperate for {i}something{/i}."
-    cw "Ouais, je pense qu'elle est désespérée pour {i}quelque chose{/i}."
+    cw "Ouais, je pense qu'elle a vraiment besoin de... {i}quelque chose{/i}."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:25
 translate french danaq1_7d7f5156:
 
     # cw "She seems like she hasn't gotten laid in {i}years{/i}."
-    cw "On dirait qu'elle n'a pas couché depuis {i}des années{/i}."
+    cw "On dirait qu'elle a pas couché depuis des années."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:27
 translate french danaq1_e7eda259:
 
     # pc "You'd be surprised."
-    pc "Tu serais surpris."
+    pc "Tu serais surprise."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:29
 translate french danaq1_e2c67529:
 
     # pc "I think you're probably right."
-    pc "Je pense que tu as probablement raison."
+    pc "Je pense que tu as raison."
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:30
 translate french danaq1_8b413a5a:
 
     # pc "How did you get {i}your{/i} job, if she seems to only want to hire guys?"
-    pc "Comment as-tu obtenu {i}ton{/i} poste, si elle semble ne vouloir embaucher que des hommes ?"
+    pc "Et toi, comment tu as ton poste, vu qu'elle a l'air de ne vouloir embaucher que des hommes ?"
 
 # game/Scenes/Dana/DanaConversation/danaq1.rpy:32
 translate french danaq1_041adc8d:
