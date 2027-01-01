@@ -4,7 +4,7 @@
 translate french danap6_769443e5:
 
     # cw "It's different. I'm still getting used to it."
-    cw "C'est différent. Je m'y habitue encore."
+    cw "C'est différent. J'essaye encore de m'y habituer."
 
 # game/Scenes/Dana/DanaConversation/danap6.rpy:16
 translate french danap6_46b86cc8:
@@ -34,13 +34,13 @@ translate french danap6_113c78cf:
 translate french danap6_9a5b0ff3:
 
     # cw "They've been sure to tell me how disappointed in me they are. How much I messed up."
-    cw "Ils n'ont pas manqué de me dire à quel point ils étaient déçus de moi. À quel point j'avais tout gâché."
+    cw "Ils n'ont pas manqué de me dire qu'ils étaient très déçus de moi. Que j'avais tout gâché."
 
 # game/Scenes/Dana/DanaConversation/danap6.rpy:23
 translate french danap6_4533bcc2:
 
     # pc "Ugh. That sucks. I'm sorry."
-    pc "Pfff. Ça craint. Je suis désolée."
+    pc "Aïe. C'est pas très classe. Je suis désolé."
 
 # game/Scenes/Dana/DanaConversation/danap6.rpy:25
 translate french danap6_58a177a3:
@@ -106,11 +106,11 @@ translate french danap6_d9c737ed:
 translate french danap6_64f87c6b:
 
     # pc "And nice to be able to spend time with you outside of work too."
-    pc "Et sympa de pouvoir passer du temps avec toi en dehors du boulot aussi."
+    pc "Et aussi de pouvoir passer du temps avec toi en dehors du boulot."
 
 # game/Scenes/Dana/DanaConversation/danap6.rpy:40
 translate french danap6_e68f8dd3:
 
     # cw "Yeah, I'm liking that part a lot too."
-    cw "Ouais, j'aime beaucoup ça aussi."
+    cw "Ouais, moi aussi, j'aime beaucoup ça."
 
