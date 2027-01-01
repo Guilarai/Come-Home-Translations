@@ -4,37 +4,37 @@
 translate french danas10_fc8209c6:
 
     # cw "It's okay, I guess."
-    cw "C'est pas mal, je suppose."
+    cw "C'est pas trop mal, oui."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:16
 translate french danas10_ceeea1c4:
 
     # cw "I think I'd rather live somewhere bigger, like Whiterock, or Baltimore, or something."
-    cw "Je pense que je préférerais vivre dans un endroit plus grand, comme Whiterock, ou Baltimore, ou quelque chose comme ça."
+    cw "Je crois que je préférerais vivre dans un endroit plus grand, comme Whiterock, ou Baltimore, je sais pas."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:17
 translate french danas10_be887bf3:
 
     # cw "There's just not much to do here. It gets a little boring sometimes."
-    cw "Il n'y a pas grand-chose à faire ici. Ça devient un peu ennuyeux parfois."
+    cw "Il n'y a pas grand-chose à faire ici. Quelquefois, on s'ennuie."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:19
 translate french danas10_c3a79c9e:
 
     # cw "And for such a small place, you'd think the crime rate would be better, but it's really not."
-    cw "Et pour un endroit aussi petit, on pourrait penser que le taux de criminalité serait meilleur, mais ce n'est vraiment pas le cas."
+    cw "Et puis, dans un endroit aussi petit, on pourrait penser que le taux de criminalité serait bas, mais c'est pas vraiment le cas."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:20
 translate french danas10_193b3ada:
 
     # cw "Seems like there's drugs on every street corner here."
-    cw "On dirait qu'il y a de la drogue à chaque coin de rue ici."
+    cw "On dirait qu'ici, à chaque coin de rue, il y a de la drogue."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:22
 translate french danas10_a557b394:
 
     # cw "But it's not too bad, I guess."
-    cw "Mais ce n'est pas si mal, je suppose."
+    cw "Mais bon, ce n'est pas si mal."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:24
 translate french danas10_957542dd:
@@ -46,31 +46,31 @@ translate french danas10_957542dd:
 translate french danas10_7a92643a:
 
     # cw "... or if Terry had to move for work or something."
-    cw "… ou si Terry devait déménager pour le travail ou autre chose."
+    cw "… ou que Terry doive déménager pour le travail ou un truc comme ça."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:28
 translate french danas10_23b19054:
 
     # cw "But I don't think that's going to happen any time soon."
-    cw "Mais je ne pense pas que ça arrive de sitôt."
+    cw "Mais je ne pense pas que ça arrivera de sitôt."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:30
 translate french danas10_b627e713:
 
     # cw "It has you."
-    cw "Tu es là."
+    cw "Il y a toi."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:32
 translate french danas10_7272bb00:
 
     # cw "And Skyhill is growing. They're opening up new places all the time."
-    cw "Et Skyhill est en pleine expansion. Ils ouvrent sans cesse de nouveaux endroits."
+    cw "Et Skyhill est en pleine expansion. Il y a régulièrement de nouveaux établissements qui ouvrent."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:33
 translate french danas10_32c7b850:
 
     # cw "So maybe it won't always be so boring."
-    cw "Alors peut-être que ça ne sera pas toujours aussi ennuyeux."
+    cw "Alors peut-être que ça ne sera pas toujours aussi morne."
 
 # game/Scenes/Dana/DanaConversation/danas10.rpy:36
 translate french danas10_5ce59e29:
